@@ -1,0 +1,137 @@
+{
+  "slug": "c-your-first-program",
+  "name": "C - Your First Program",
+  "structure": "standalone",
+  "tasks": [
+    {
+      "slug": "knock-knock",
+      "displaySlug": "0-knock-knock",
+      "title": "Knock, knock",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "knock.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "1d0467da1b93dd83e5810d21c6f0aaf9753c0dc5a84a7a4cac2adf5ac3180d30"
+    },
+    {
+      "slug": "two-lines-one-call",
+      "displaySlug": "1-two-lines-one-call",
+      "title": "Two lines, one call",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "two_lines.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "51b8baa51c394d0d9325dd172b53aa39a443cccddb23da41f22e0ee590f82695"
+    },
+    {
+      "slug": "quote-unquote",
+      "displaySlug": "2-quote-unquote",
+      "title": "Quote, unquote",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "quotes.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "6c420ee39a48d1311f2fbbf063f4fa56106d576c1abbc13f6dea8d1da3c0e25e"
+    },
+    {
+      "slug": "no-newline-needed",
+      "displaySlug": "3-no-newline-needed",
+      "title": "No newline needed",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "no_newline.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "9f68f6fdae6bc3e7827348635f9796f80809d27e95330087b83fabd5d3688f05"
+    },
+    {
+      "slug": "letter-by-letter",
+      "displaySlug": "4-letter-by-letter",
+      "title": "Letter by letter",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "letters.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "3c9d7886f8f925ef147e2029c5304df52324d4ceff819735a17e005c458ba377"
+    },
+    {
+      "slug": "not-zero-this-time",
+      "displaySlug": "5-not-zero-this-time",
+      "title": "Not zero this time",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "status.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "68c80bcd40685fed9d4e1d189fb7cfe61e1fa5328c65f1562550b822cf641ec4"
+    },
+    {
+      "slug": "going-up",
+      "displaySlug": "6-going-up",
+      "title": "Going up",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "elevator.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "eb4de11d7a07421399bc6bf86bc6403c42c9ed9e4ac2786bf45e3ca5809c9b4f"
+    },
+    {
+      "slug": "fix-the-build",
+      "displaySlug": "7-fix-the-build",
+      "title": "Fix the build",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "fix.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "030262690d4685106139dd9b4effc69815171595bcabbb0fa798ccf5af351b45"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "8-knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "a-path-full-of-traps",
+      "displaySlug": "9-a-path-full-of-traps",
+      "title": "A path full of traps",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "path.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "995779c756d5d705aa679e4a60902d0ef8b6545af8a43a6bbb000e8f5fc3d111"
+    },
+    {
+      "slug": "one-hundred-percent",
+      "displaySlug": "10-one-hundred-percent",
+      "title": "One hundred percent",
+      "language": "c",
+      "framework": "bats",
+      "submissionFiles": [
+        "percent.c"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "83fa7ebb3dca9159e655b4f8cc451d15b4d44b7d22d48c0330e4aae0e717257f"
+    }
+  ]
+}
