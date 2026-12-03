@@ -1,0 +1,167 @@
+{
+  "slug": "python-classes-and-objects",
+  "name": "Python - Your First Class: a Robot",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "hello-robot",
+      "displaySlug": "hello-robot",
+      "title": "Hello, Robot",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "99907c3d469b7b9ac82179144246594b94b363fe22c2b4d54fc78e16f71e6db6"
+    },
+    {
+      "slug": "whats-your-name",
+      "displaySlug": "whats-your-name",
+      "title": "What's your name?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "0247b0e62dcbd254be7f8e5b7570379acbe2d4de9602dc3b801c74dff6eae1e3"
+    },
+    {
+      "slug": "report-for-duty",
+      "displaySlug": "report-for-duty",
+      "title": "Report for duty",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "dd6226eeee608993af897e5c4c351876681ab66aea4f32d383f6019233773e98"
+    },
+    {
+      "slug": "inside-out",
+      "displaySlug": "inside-out",
+      "title": "Inside out",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "f6bde2a330ba54ff05449cd2f7bb670f8cbe53137ed3c8aae9239a442ebfba8f"
+    },
+    {
+      "slug": "keep-it-private",
+      "displaySlug": "keep-it-private",
+      "title": "Keep it private",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "bfe8be2cd647e9079dee037289643c219b9040ea5f2d6e704aeab6a195e5bd31"
+    },
+    {
+      "slug": "no-strings-attached",
+      "displaySlug": "no-strings-attached",
+      "title": "No strings attached",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "59219a04c7cb30379c458c562644a2f13d2000e03aec47d0a4aa6d80174548cf"
+    },
+    {
+      "slug": "status-report",
+      "displaySlug": "status-report",
+      "title": "Status report",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "866a6ca1cfa37bfc3253bf42c092359bb58fc918d9583c14f734eb40eec6ef25"
+    },
+    {
+      "slug": "get-it-set-it",
+      "displaySlug": "get-it-set-it",
+      "title": "Get it, set it",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "21afd7e828853bad4ae73583eed438f75790717c9c752b988271049440c9a054"
+    },
+    {
+      "slug": "charge-and-drain",
+      "displaySlug": "charge-and-drain",
+      "title": "Charge and drain",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "727e14604bb563185b9ba4618a4e5b53a618df83eabd88f6b700ac970dd6ed9b"
+    },
+    {
+      "slug": "battery-bar",
+      "displaySlug": "battery-bar",
+      "title": "Battery bar",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "8e806457340cc87a2b4773e96b7a7c10a5e2001979fb4a24e80ab71fee25f19d"
+    },
+    {
+      "slug": "where-are-you",
+      "displaySlug": "where-are-you",
+      "title": "Where are you?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "fae9804c19aa3be61b1f2af1a2f6eac1b18e544efae2b57acf454c5c487dc00b"
+    },
+    {
+      "slug": "on-the-move",
+      "displaySlug": "on-the-move",
+      "title": "On the move",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "7b6c9d580c34adcfc8a0e41ae6a3d5b9dd7f2dea141768dcce3805b276e863df"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "introduce-yourself",
+      "displaySlug": "introduce-yourself",
+      "title": "Introduce yourself",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "dca023ca8d24649e8e041983ff1f613ff22745f457e451e4fdf158d5d1124d48"
+    },
+    {
+      "slug": "battery-battle",
+      "displaySlug": "battery-battle",
+      "title": "Battery battle",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "fad206fa19bb9e4358e7b416868d989b9073f4de96f3b8759f649d32b25c93c0"
+    },
+    {
+      "slug": "the-whole-fleet",
+      "displaySlug": "the-whole-fleet",
+      "title": "The whole fleet",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a041c8b39fd9c774233239c38560143176ce2978c6572c5d2df9c205de3943c2"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "slug": "python-more-data-structures-set-dictionary",
+  "name": "Python - More Data Structures: Set, Dictionary",
+  "structure": "standalone",
+  "tasks": [
+    {
+      "slug": "find-and-replace",
+      "displaySlug": "0-find-and-replace",
+      "title": "Find and replace",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "search_replace.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "437fe0042c67ce3e31eb9f969517c0248f451b0c7dee749a1a9780ba59c002fc"
+    },
+    {
+      "slug": "square-the-grid",
+      "displaySlug": "1-square-the-grid",
+      "title": "Square the grid",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "square_matrix_simple.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "6001407397fc04ec423c6e4c35a3abb489e7449e228e105c0fddb7227a958936"
+    },
+    {
+      "slug": "once-is-enough",
+      "displaySlug": "2-once-is-enough",
+      "title": "Once is enough",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "uniq_add.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "62d69f724e46296b22791db492db767f58aa884abbb5a4e636ffd7cf9552a002"
+    },
+    {
+      "slug": "common-ground",
+      "displaySlug": "3-common-ground",
+      "title": "Common ground",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "common_elements.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "c010bddd8b12c097c36479b34fccebe80437a18ae4ca569cffe2afe828fbbf84"
+    },
+    {
+      "slug": "one-side-only",
+      "displaySlug": "4-one-side-only",
+      "title": "One side only",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "only_diff_elements.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "b9ac47bb4e494e969c38544746062d08dad9d455769a981103b01a7017790541"
+    },
+    {
+      "slug": "how-many-keys",
+      "displaySlug": "5-how-many-keys",
+      "title": "How many keys?",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "number_keys.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "7b0c878c2b07c974afffde16dc0da152cf790c342df9931f03963f73b763d951"
+    },
+    {
+      "slug": "set-or-reset",
+      "displaySlug": "6-set-or-reset",
+      "title": "Set or reset",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "update_dictionary.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "5b5bb8e0f740e603885d12ac29f99800173fc983bfb6aa574bff04256ca246c8"
+    },
+    {
+      "slug": "lose-the-key",
+      "displaySlug": "7-lose-the-key",
+      "title": "Lose the key",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "simple_delete.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "7e07a096b00c1bd7a91878e0c9c1436fe75a90b38cdcefa9cc1c14681a523f7b"
+    },
+    {
+      "slug": "keys-in-order",
+      "displaySlug": "8-keys-in-order",
+      "title": "Keys in order",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_sorted_dictionary.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "a45ac4a5c9e472499b8150de00e14acbc7de4df81b8a0aabb4b8f44bcbdb4f16"
+    },
+    {
+      "slug": "double-up",
+      "displaySlug": "9-double-up",
+      "title": "Double up",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "multiply_by_2.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "ef460143ebcce3e071956c255d51e54977f5d416ab27e0684858928c81b4c73a"
+    },
+    {
+      "slug": "top-of-the-class",
+      "displaySlug": "10-top-of-the-class",
+      "title": "Top of the class",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "best_score.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "01f9407b2bbda1bf5905ae300daf6fbb07efbaaa2d644fd826e9236cdfb0583f"
+    },
+    {
+      "slug": "map-it-out",
+      "displaySlug": "11-map-it-out",
+      "title": "Map it out",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "multiply_list_map.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "22dcd0ef695cb7dc7148cfbb6faeefacd0b94fe53ca2d74c6745c3fd9d3362e4"
+    },
+    {
+      "slug": "when-in-rome",
+      "displaySlug": "12-when-in-rome",
+      "title": "When in Rome",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "roman_to_int.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "fc21e4ad92195e095c28687ca11b366941c5487098579586edc4fb3745433efa"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "13-knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "weigh-it-up",
+      "displaySlug": "14-weigh-it-up",
+      "title": "Weigh it up",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "weight_average.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "2f661b587471a10237485a76dc1033d80d2b73200392c9827c4efd4f9e1a10ce"
+    },
+    {
+      "slug": "no-loops-allowed",
+      "displaySlug": "15-no-loops-allowed",
+      "title": "No loops allowed",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "square_matrix_map.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "4bdbef2f224ed2119ac716b082e5bf59e5fae287b78aab5dce9604802867c9ce"
+    },
+    {
+      "slug": "lose-the-value",
+      "displaySlug": "16-lose-the-value",
+      "title": "Lose the value",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "complex_delete.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "abc335261f9ba578de85cc3a3947bc226de46bbc6776ec0c4d6b53546aafd4a8"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "python-battleship",
+  "name": "Python - Pipes and Cables",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "name-that-square",
+      "displaySlug": "name-that-square",
+      "title": "Name that square",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "0c55cadd19ba485974cdb75c5a7ac05b5528a6ec38ce671e69819eae244b8448"
+    },
+    {
+      "slug": "read-the-map",
+      "displaySlug": "read-the-map",
+      "title": "Read the map",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "ec9cc5e014b2aafdabdd5cdc0cecb1a77a7c1c51d38267d39909478d1661e8a3"
+    },
+    {
+      "slug": "blank-map",
+      "displaySlug": "blank-map",
+      "title": "Blank map",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b97dd93bddf41bc51c9c34632beca562b57cd338ea167f57e77410ca0f613133"
+    },
+    {
+      "slug": "buried-line",
+      "displaySlug": "buried-line",
+      "title": "A buried line",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a5fa8b25ee47ee6e7b15fdc19d07d84b72d3462b688c553c9b55072f57843a22"
+    },
+    {
+      "slug": "lay-a-line",
+      "displaySlug": "lay-a-line",
+      "title": "Lay a line",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "bd0cb4d372f8e6e87f2e92f63a3fbc5754f9a2c2b487a28553d1277468c5ab7f"
+    },
+    {
+      "slug": "mind-the-edges",
+      "displaySlug": "mind-the-edges",
+      "title": "Mind the edges",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "5c62952464c44e7aa941110e88a7c4284715c6303b42ec145234057719d39e10"
+    },
+    {
+      "slug": "anywhere-will-do",
+      "displaySlug": "anywhere-will-do",
+      "title": "Anywhere will do",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "008623fa68135c70b2b964458b8ac43f3026637f097158ce5a7ea58051caf564"
+    },
+    {
+      "slug": "beep",
+      "displaySlug": "beep",
+      "title": "Beep",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "11754b05fe1f7c3ec0d61b6dedb7c50b7a9731df47a1bd05c2a9bef79006e892"
+    },
+    {
+      "slug": "all-mapped",
+      "displaySlug": "all-mapped",
+      "title": "All mapped",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "22e8e61a28874df1e9df7e5d40345635d960e531497831e7f67bd489473c31d6"
+    },
+    {
+      "slug": "who-scans",
+      "displaySlug": "who-scans",
+      "title": "Who scans?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "7fd7ab1068c7bcfc24f2a1f1d8096eb7f0bac2fbe42d86a44af214d14d52dad2"
+    },
+    {
+      "slug": "on-site",
+      "displaySlug": "on-site",
+      "title": "On site",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a2e414de9aff7c11367e941041457425ddee465e9601bf33c6d47ddf17c5f584"
+    },
+    {
+      "slug": "robot-mode",
+      "displaySlug": "robot-mode",
+      "title": "Robot mode",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "152b243ad1789d5112d7b28a3a42143ea76f6fb7557ae75e785c8b7e248f8e2f"
+    },
+    {
+      "slug": "site-log",
+      "displaySlug": "site-log",
+      "title": "Site log",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "c51648154a81853c7efbd2f9a135b0c0cc9c4d1276c9f2afb658b39f7b174cd3"
+    },
+    {
+      "slug": "main-menu",
+      "displaySlug": "main-menu",
+      "title": "Main menu",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "7940c9ec5ca76f1476bd645a5b4c524cf3945868dbfbb460c2ade9c3dbfc2d0d"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "knock-off-time",
+      "displaySlug": "knock-off-time",
+      "title": "Knock-off time",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "3e15a5b306390da4319bf9dbdedc37a37acec906a28b226b37e0901ac276c0ff"
+    },
+    {
+      "slug": "follow-the-beep",
+      "displaySlug": "follow-the-beep",
+      "title": "Follow the beep",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "dee01a318d62278fc1434c59d2566c6ab4b6e3edf813760452add2acdf80c168"
+    },
+    {
+      "slug": "best-of-the-log",
+      "displaySlug": "best-of-the-log",
+      "title": "Best of the log",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "dc30d6d56ecde0bd3999bb91da2dc5dd3b6620528a892036a31b9c6623bdcb4c"
+    }
+  ]
+}

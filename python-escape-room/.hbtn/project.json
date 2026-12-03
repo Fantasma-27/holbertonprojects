@@ -1,0 +1,167 @@
+{
+  "slug": "python-escape-room",
+  "name": "Python - Escape Room",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "a-way-through",
+      "displaySlug": "a-way-through",
+      "title": "A way through",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "116c175db466a19cfb3cec504459e437b399a399e4da48046257ef30613597de"
+    },
+    {
+      "slug": "four-walls",
+      "displaySlug": "four-walls",
+      "title": "Four walls",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "e17aaa9d039979dc84e34a225b16b97d80ec0f0c191c92a4b01e5c49a5e0ca8f"
+    },
+    {
+      "slug": "blueprints",
+      "displaySlug": "blueprints",
+      "title": "Blueprints",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "f9fdd2b63609bb3b2f263f39b5412ed1115b2332d0604e90c52584b326294869"
+    },
+    {
+      "slug": "finders-keepers",
+      "displaySlug": "finders-keepers",
+      "title": "Finders keepers",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "43a3dd42a01d0c036c6edcf5ba52e6b9de1a9077a34e4be2f91565c8bc47fd7e"
+    },
+    {
+      "slug": "a-closer-look",
+      "displaySlug": "a-closer-look",
+      "title": "A closer look",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "fe7c20cd1ad92506e0e8447c326f066f6c3c628dc3f795d56154a4f3f9df615a"
+    },
+    {
+      "slug": "on-the-move",
+      "displaySlug": "on-the-move",
+      "title": "On the move",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b00bc390a89e661bb4b368a09ef1250a1b531ce27aae0dcf30f64348d69e260f"
+    },
+    {
+      "slug": "what-now",
+      "displaySlug": "what-now",
+      "title": "What now?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "f4bafa752cdf35476e97c439c7abd3002f4f75490e0c5f3298a251a2b64ecb70"
+    },
+    {
+      "slug": "let-me-out",
+      "displaySlug": "let-me-out",
+      "title": "Let me out!",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "0b51a426a05207b9abf153c8268ca634932fcf3b785da2a6afbc8eda6b9feec6"
+    },
+    {
+      "slug": "under-lock-and-key",
+      "displaySlug": "under-lock-and-key",
+      "title": "Under lock and key",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "5aee94d77adaa8a4f9f0f726e3c434896fa4c5b2829ee75d2b35951d085c2267"
+    },
+    {
+      "slug": "turn-the-key",
+      "displaySlug": "turn-the-key",
+      "title": "Turn the key",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "e89fa0e44c8d9b6703430dae55870b23b29330a783bc2fac8927c6bf5a03d47e"
+    },
+    {
+      "slug": "speak-friend",
+      "displaySlug": "speak-friend",
+      "title": "Speak, friend",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "21e8892f285582632d6a92917255735a0f06142315b5a4a831bf420c267ccbc2"
+    },
+    {
+      "slug": "which-house",
+      "displaySlug": "which-house",
+      "title": "Which house?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "20e4b58eae1f178d47535ce69f9bfc32aade6d745eb9fafaa5096d795dd17cf5"
+    },
+    {
+      "slug": "your-own-house",
+      "displaySlug": "your-own-house",
+      "title": "Your own house",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "not-today",
+      "displaySlug": "not-today",
+      "title": "Not today",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "17dc47856cc57422d452fece8af6d9bf417ff370fefa953fc640a08d2a09e964"
+    },
+    {
+      "slug": "against-the-clock",
+      "displaySlug": "against-the-clock",
+      "title": "Against the clock",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a09c6ad66ce25395008c1cb8b0ccee84ded4fc9e313568f1b294e9367b6ac372"
+    },
+    {
+      "slug": "save-point",
+      "displaySlug": "save-point",
+      "title": "Save point",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "cf05c81bcce1b364baa8a68a1d5c1f1c3ddb84872cc50283ebd170beed7ace91"
+    }
+  ]
+}

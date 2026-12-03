@@ -1,0 +1,167 @@
+{
+  "slug": "python-hangman",
+  "name": "Python - Putting It Together: a Vocabulary Trainer",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "open-the-book",
+      "displaySlug": "open-the-book",
+      "title": "Open the book",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "cf4a4d13b09997b13b8fbbd98ab13bfe3e2d11f4a1b5b9469f9971b295092fde"
+    },
+    {
+      "slug": "luck-of-the-draw",
+      "displaySlug": "luck-of-the-draw",
+      "title": "Luck of the draw",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "63051a4631bf964e241f297add3937b3204d9969ba851cf952dff865b2387ce3"
+    },
+    {
+      "slug": "fill-in-the-blanks",
+      "displaySlug": "fill-in-the-blanks",
+      "title": "Fill in the blanks",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "30f92b0a9268d2505c8679379efe465d3cb19aaf1abd25e95eabb64921f35600"
+    },
+    {
+      "slug": "take-a-guess",
+      "displaySlug": "take-a-guess",
+      "title": "Take a guess",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "4b446210b0f5913b6eb16557efd7a3c0f2d4c3fde60915383f11bf6368605bce"
+    },
+    {
+      "slug": "one-letter-please",
+      "displaySlug": "one-letter-please",
+      "title": "One letter, please",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b0fe9755691f8c5d30dd4ed3ff15ff1303556c7997be938f7de620dd717ff4a2"
+    },
+    {
+      "slug": "out-of-misses",
+      "displaySlug": "out-of-misses",
+      "title": "Out of misses",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "9e2bad4605745a93716021b3325726d99eeeb6f11982f87d09d08ea80e1c28d7"
+    },
+    {
+      "slug": "mind-the-gap",
+      "displaySlug": "mind-the-gap",
+      "title": "Mind the gap",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "6f75912a55d86a164f9cf639b801c51fa07b9558f587bfbd7fc2ba4fc82f45ff"
+    },
+    {
+      "slug": "where-do-i-stand",
+      "displaySlug": "where-do-i-stand",
+      "title": "Where do I stand?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "6d87e8e8f70dd93ed122153abae506150218e67951b5b93e6c04b89706af8d13"
+    },
+    {
+      "slug": "your-turn",
+      "displaySlug": "your-turn",
+      "title": "Your turn",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "dcdef2a02f825870c4405dfe21a85ecb4eafccd4f5e09673cf187338debd5fe8"
+    },
+    {
+      "slug": "another-one",
+      "displaySlug": "another-one",
+      "title": "Another one?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "11020888b72fb6ae663783d40ef778f98fa8155a54911d42e4b9051f690e6fce"
+    },
+    {
+      "slug": "call-it-a-day",
+      "displaySlug": "call-it-a-day",
+      "title": "Call it a day",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "9e17704cbe3f008bf29254ee829fef267b9c8a4ee9d70354ae8f9a1c8afd1bd7"
+    },
+    {
+      "slug": "exam-mode",
+      "displaySlug": "exam-mode",
+      "title": "Exam mode",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "c05167776e9d95f189e17cf7211b44d49d49e5ec82d6bd3573ceb60e837606ca"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "keep-score",
+      "displaySlug": "keep-score",
+      "title": "Keep score",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b64c86e98e6c25ed61f6cd9f6003fcc2540b5885ed959325cad718a3cf5e6c10"
+    },
+    {
+      "slug": "hardest-first",
+      "displaySlug": "hardest-first",
+      "title": "Hardest first",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "cc3daf9c22d27e44f453e94c25b1f3b7ac55e90ad1beb904697ecdd76a868431"
+    },
+    {
+      "slug": "cafe-or-cafe",
+      "displaySlug": "cafe-or-cafe",
+      "title": "Café or cafe",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "776d2a6fd758083ba9109d2a3c7aa69ad1f70b37772533ef7040301579d12c3e"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "python-hello-world",
+  "name": "Python - Hello, World",
+  "structure": "standalone",
+  "tasks": [
+    {
+      "slug": "hello-world",
+      "displaySlug": "0-hello-world",
+      "title": "Hello, World!",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "hello.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "a62fe009f14ffa81c6d0f06b69ea5568dec67dee868362211527d39eb9d4c444"
+    },
+    {
+      "slug": "mind-the-quote",
+      "displaySlug": "1-mind-the-quote",
+      "title": "Mind the quote",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "064493079176ebd7e1a80e89ccd78073eebda6f5a71ec203dfce715ab6a4c467"
+    },
+    {
+      "slug": "98-battery-street",
+      "displaySlug": "2-98-battery-street",
+      "title": "98 Battery Street",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_number.py"
+      ],
+      "revisionNumber": 2,
+      "publicBundleHash": "cf91247303b7e8c1a3a436e447161c3119b55c9bc524b2450bd53b2809583403"
+    },
+    {
+      "slug": "two-decimals-no-more",
+      "displaySlug": "3-two-decimals-no-more",
+      "title": "Two decimals, no more",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_float.py"
+      ],
+      "revisionNumber": 2,
+      "publicBundleHash": "ecd9eda3c92ec05144f612e12024a6ee1dbd5eeada1bc9b39c661c716e780b89"
+    },
+    {
+      "slug": "glue-two-strings",
+      "displaySlug": "4-glue-two-strings",
+      "title": "Glue two strings",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "concat.py"
+      ],
+      "revisionNumber": 2,
+      "publicBundleHash": "646aa47e12d36e21e0ed443d4513e2c45c0a5da330f47bce409e65be298eff66"
+    },
+    {
+      "slug": "repeat-after-me",
+      "displaySlug": "5-repeat-after-me",
+      "title": "Repeat after me",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_string.py"
+      ],
+      "revisionNumber": 2,
+      "publicBundleHash": "0af8de63e76a4d8cef55799011f382b9604046a7a6718631d77a173b3772a80c"
+    },
+    {
+      "slug": "first-last-and-middle",
+      "displaySlug": "6-first-last-and-middle",
+      "title": "First, last and middle",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "edges.py"
+      ],
+      "revisionNumber": 2,
+      "publicBundleHash": "5e4338c35adba2ed54f45af5c51ba908debb42c118fd5deb2d5a4874c639dad5"
+    },
+    {
+      "slug": "slice-a-new-sentence",
+      "displaySlug": "7-slice-a-new-sentence",
+      "title": "Slice a new sentence",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "concat_edges.py"
+      ],
+      "revisionNumber": 2,
+      "publicBundleHash": "569efc8f05d09ee71bb1415e85ffe11de89e49b7cd5bb25b0eb2764ef3e1fa7d"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "8-knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 2,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "the-zen-of-python",
+      "displaySlug": "9-the-zen-of-python",
+      "title": "The Zen of Python",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "easter_egg.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "f8c1601ecafe746ad2a57eda277804b972b12d24f78ed5e43a741e63ce052cd8"
+    }
+  ]
+}

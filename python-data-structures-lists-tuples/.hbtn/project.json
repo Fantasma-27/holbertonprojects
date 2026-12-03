@@ -1,0 +1,173 @@
+{
+  "slug": "python-data-structures-lists-tuples",
+  "name": "Python - Data Structures: Lists, Tuples",
+  "structure": "standalone",
+  "tasks": [
+    {
+      "slug": "trade-places",
+      "displaySlug": "0-trade-places",
+      "title": "Trade places",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "switch.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "ecf52b9541d62bc9a30d43a40c86f5589d63b51dfc3c42a152bdcbd418ebb43c"
+    },
+    {
+      "slug": "one-per-line",
+      "displaySlug": "1-one-per-line",
+      "title": "One per line",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_list_integer.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "f47759e5af31e5d503a7921f750258b7899c58b9c9641b6257a421dd136e941f"
+    },
+    {
+      "slug": "last-one-first",
+      "displaySlug": "2-last-one-first",
+      "title": "Last one first",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_reversed_list_integer.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "f89ae0007e5cb2c62d1f93b0de7e93b589c31b5eb150c4e61d8b38a5ae225402"
+    },
+    {
+      "slug": "within-bounds",
+      "displaySlug": "3-within-bounds",
+      "title": "Within bounds",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "element_at.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "0172dd339048bd0bcbb1bcac82314cfebdb8b0d35f8ac4743325ae3659c8121d"
+    },
+    {
+      "slug": "replace-in-place",
+      "displaySlug": "4-replace-in-place",
+      "title": "Replace in place",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "replace_in_list.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "faca45c957297f28efe23b52cfd300ddd3a7e423dd189c214b257778f6dedf13"
+    },
+    {
+      "slug": "replace-in-a-copy",
+      "displaySlug": "5-replace-in-a-copy",
+      "title": "Replace in a copy",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "new_in_list.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "0f1759c9258c27e708448bd4d0eceac239c660bf23205ec337ad607f02ba0b25"
+    },
+    {
+      "slug": "one-item-less",
+      "displaySlug": "6-one-item-less",
+      "title": "One item less",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "delete_at.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "3fae030fd8a373f53233137597f4ad88114947b1e9986d8dbe6a5d96ca719763"
+    },
+    {
+      "slug": "can-you-c-me-now",
+      "displaySlug": "7-can-you-c-me-now",
+      "title": "Can you C me now?",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "no_c.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "83541b9409d3403b7638f38abddef41dad5a7963ec4f1e82fcd0421b276e34e1"
+    },
+    {
+      "slug": "rows-and-columns",
+      "displaySlug": "8-rows-and-columns",
+      "title": "Rows and columns",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_matrix_integer.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "f6344a3d1c5b21c918957fa2816f040510af8be17b66274fd41940555a56bded"
+    },
+    {
+      "slug": "the-biggest-of-them-all",
+      "displaySlug": "9-the-biggest-of-them-all",
+      "title": "The biggest of them all",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "max_integer.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "cb44f28c19b0ad83c8afde990a0c5d06010e7236c452209f21b78262370af488"
+    },
+    {
+      "slug": "even-or-not",
+      "displaySlug": "10-even-or-not",
+      "title": "Even or not",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "divisible_by_2.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "fe50a2f6aa62f3272b0e105d9f2e12d93b7a3d21ab38c19040b823f8652bf08f"
+    },
+    {
+      "slug": "two-returns-in-one",
+      "displaySlug": "11-two-returns-in-one",
+      "title": "Two returns in one",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "multiple_returns.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "cc1176b99efd8cf9fa5334a712b6de6c3865ffedc4835c7b9cc0aaddb64e91b9"
+    },
+    {
+      "slug": "tuple-plus-tuple",
+      "displaySlug": "12-tuple-plus-tuple",
+      "title": "Tuple plus tuple",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "add_tuple.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "320a9ce038ec1c2d3bf1e5a24b53641fe20ac45c5a2d979c8f2ffb061d865e22"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "13-knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    }
+  ]
+}

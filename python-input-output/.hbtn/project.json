@@ -1,0 +1,187 @@
+{
+  "slug": "python-input-output",
+  "name": "Python - Input/Output: a Warehouse",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "read-it-out",
+      "displaySlug": "read-it-out",
+      "title": "Read it out",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "86e009c36dd19c20772455622f6af0045869314fab119f74386374bc5a01a980"
+    },
+    {
+      "slug": "count-the-crates",
+      "displaySlug": "count-the-crates",
+      "title": "Count the crates",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "d073ff4ac0dfcc50357d2c1aba36a5db730c61f8e96e331e2ff6ffce47f3459c"
+    },
+    {
+      "slug": "top-of-the-pile",
+      "displaySlug": "top-of-the-pile",
+      "title": "Top of the pile",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 2,
+      "publicBundleHash": "a762a32139ee07df5bb222c2620c3c8f18d1b84dca5d32c3f6f55b970c16d6e6"
+    },
+    {
+      "slug": "fresh-sheet",
+      "displaySlug": "fresh-sheet",
+      "title": "Fresh sheet",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a51773af7dba24a2650852c5890d7e9948c650e64e11c8554ec7831097d738a5"
+    },
+    {
+      "slug": "one-more-line",
+      "displaySlug": "one-more-line",
+      "title": "One more line",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a58faa3553861b16765482252affd71987fd743f520c8646f722a7f559424ebb"
+    },
+    {
+      "slug": "where-was-i",
+      "displaySlug": "where-was-i",
+      "title": "Where was I?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "26cd0865c62e30116fde0812ab2a7b2d42b6604ef853b5a42a49af96dfe53d3a"
+    },
+    {
+      "slug": "pack-and-unpack",
+      "displaySlug": "pack-and-unpack",
+      "title": "Pack and unpack",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "66611e30d599f73a616f3a4a284c7ab0477c513bbb9e312d0246150529c3d9d0"
+    },
+    {
+      "slug": "nothing-half-written",
+      "displaySlug": "nothing-half-written",
+      "title": "Nothing half-written",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a5cc09f89b7af1644e8cd05496ce77607585ccf7dc6e41eaa4d0713f5ee772f7"
+    },
+    {
+      "slug": "back-from-the-shelf",
+      "displaySlug": "back-from-the-shelf",
+      "title": "Back from the shelf",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b8d7b5d38e48381bb4ee69eb21de2b00e80a49b4765817581faf30363a1bb6a3"
+    },
+    {
+      "slug": "goods-in",
+      "displaySlug": "goods-in",
+      "title": "Goods in",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "66801db7a23f1b651f79e64385d8c87f9ff395670ed61d23a16b0095abd797fb"
+    },
+    {
+      "slug": "on-paper",
+      "displaySlug": "on-paper",
+      "title": "On paper",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "e66f001cb8faefb53145ef5f1c828788655fc14197633a80d3cb5c7086b3e10d"
+    },
+    {
+      "slug": "just-the-price",
+      "displaySlug": "just-the-price",
+      "title": "Just the price",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "5a355fb979ba9b960b1bec451466c02e1acb7df89a630d5086d7a6701d191bfa"
+    },
+    {
+      "slug": "back-from-paper",
+      "displaySlug": "back-from-paper",
+      "title": "Back from paper",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b05c852bc4d6ad98bd07988257614785c9c6899ae4413c915253d63418ff6cc5"
+    },
+    {
+      "slug": "the-stock-book",
+      "displaySlug": "the-stock-book",
+      "title": "The stock book",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "ab566585e3a9e26230396a8969e00969d2df10051b4f1c2f35847119ba9f4165"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "flag-it",
+      "displaySlug": "flag-it",
+      "title": "Flag it",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "bfdc39120f6db584c3dac2b657646d3f0e239901f3d7610b17bc3078b8299d77"
+    },
+    {
+      "slug": "end-of-shift",
+      "displaySlug": "end-of-shift",
+      "title": "End of shift",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "89ae2ade7707bd1e786bc5b0215dee6fc546b5c2fb1ae54e382bee40e409e20f"
+    },
+    {
+      "slug": "spreadsheet-ready",
+      "displaySlug": "spreadsheet-ready",
+      "title": "Spreadsheet ready",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "9f6b663d1ddee986b61d345b82cfa6fe7e4376a3584a169ad17e66804eaec15f"
+    }
+  ]
+}

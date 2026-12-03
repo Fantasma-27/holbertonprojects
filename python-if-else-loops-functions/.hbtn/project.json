@@ -1,0 +1,209 @@
+{
+  "slug": "python-if-else-loops-functions",
+  "name": "Python - if/else, loops, functions",
+  "structure": "standalone",
+  "tasks": [
+    {
+      "slug": "positive-negative-or-zero",
+      "displaySlug": "0-positive-negative-or-zero",
+      "title": "Positive, negative or zero",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "positive_or_negative.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "ee3f723266f14e402e59960cb9499a2f665e74dc9285141040c4481575e30fba"
+    },
+    {
+      "slug": "make-the-grade",
+      "displaySlug": "1-make-the-grade",
+      "title": "Make the grade",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "grade.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "530072824db6165979851f681ec140f98d31db3dd8748a4c8fff949d8ef13849"
+    },
+    {
+      "slug": "from-0-to-0x62",
+      "displaySlug": "2-from-0-to-0x62",
+      "title": "From 0 to 0x62",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_hexa.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "b413013b8a4e209155b4c624fd0011146eedf8f82686a3aa546f278d3ed17978"
+    },
+    {
+      "slug": "the-alphabet-game",
+      "displaySlug": "3-the-alphabet-game",
+      "title": "The alphabet game",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_alphabet.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "2730cbae8deb76795b11eba902323cf1f0b8de6bde9163ac4e9b5de3f0cbb455"
+    },
+    {
+      "slug": "hold-the-q-and-the-e",
+      "displaySlug": "4-hold-the-q-and-the-e",
+      "title": "Hold the q and the e",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_alphabt.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "df3f5871823772b3aa1e62151757a9cd50cc5cf4066561c9681dbc87d68db21e"
+    },
+    {
+      "slug": "from-00-to-99",
+      "displaySlug": "5-from-00-to-99",
+      "title": "From 00 to 99",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_comb2.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "119a3444ce08dfda144e135fffb1f75ea8ef1a88583beac1d47d43264e0f8866"
+    },
+    {
+      "slug": "the-last-digit",
+      "displaySlug": "6-the-last-digit",
+      "title": "The last digit",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "last_digit.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "0141ad73e956e0185716fa3e216d323623c95fe3bca70dc87256d6ce4eb23cc1"
+    },
+    {
+      "slug": "add-it-up",
+      "displaySlug": "7-add-it-up",
+      "title": "Add it up",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "add.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "b45c5860f0d057d6764133477715ce6811679accc3e818b38035f5c2d240fcee"
+    },
+    {
+      "slug": "power-up",
+      "displaySlug": "8-power-up",
+      "title": "Power up",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "power.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "90fbb18e0f7b53dc281a41e2ac8fc00eaead1053986ff2b3aa4f3344575e5846"
+    },
+    {
+      "slug": "print-it-then-return-it",
+      "displaySlug": "9-print-it-then-return-it",
+      "title": "Print it, then return it",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_last_digit.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "febe01b91ff08e01406cf4969992c84e894ec7787a507f903e95c7a622a91e96"
+    },
+    {
+      "slug": "is-it-lowercase",
+      "displaySlug": "10-is-it-lowercase",
+      "title": "Is it lowercase?",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "islower.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "3166284e203ae158305c06bbfaa93b6a52845259c3282afe0b71182aa63dff66"
+    },
+    {
+      "slug": "say-it-louder",
+      "displaySlug": "11-say-it-louder",
+      "title": "Say it louder",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "uppercase.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "c1ae8bb09d97dc5440d31568fc5a5d32fea38e450adb627322d5154d181ba9bb"
+    },
+    {
+      "slug": "fizz-buzz",
+      "displaySlug": "12-fizz-buzz",
+      "title": "Fizz Buzz",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "fizzbuzz.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "11a7aae46edb01117d00405003e1fc76d4bc23d2e8b3a7569de52f7470608ab1"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "13-knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "remove-at-position",
+      "displaySlug": "14-remove-at-position",
+      "title": "Remove at position",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "remove_char_at.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "bf1e98891d41c85e7f2b7ec778136bd6c7451bc1d9cc6159cc831281ecb72265"
+    },
+    {
+      "slug": "smile-in-the-mirror",
+      "displaySlug": "15-smile-in-the-mirror",
+      "title": "Smile in the mirror",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_tebahpla.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "187ae3a3fecd0470fbc94c441f3405b4105871980170b8c60a43d2d55167922a"
+    },
+    {
+      "slug": "01-is-the-same-as-10",
+      "displaySlug": "16-01-is-the-same-as-10",
+      "title": "01 is the same as 10",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "print_comb3.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "b6001c6229307966346832ebf48ed08066cb128ac30e8002cb61122b9ae09b70"
+    }
+  ]
+}

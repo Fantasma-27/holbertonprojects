@@ -1,0 +1,125 @@
+{
+  "slug": "python-import-modules",
+  "name": "Python - import & modules",
+  "structure": "standalone",
+  "tasks": [
+    {
+      "slug": "everything-can-be-imported",
+      "displaySlug": "0-everything-can-be-imported",
+      "title": "Everything can be imported",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "variable_load.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "7d970b35cdd658af62831b08f3c65d4542983ece662e8b149425edcc5f8161d1"
+    },
+    {
+      "slug": "borrow-a-function",
+      "displaySlug": "1-borrow-a-function",
+      "title": "Borrow a function",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "add.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "44b1343943965db4dc73fe004bd346ed229ba4c49b1bb8364127d7ab1d81671e"
+    },
+    {
+      "slug": "my-first-toolbox",
+      "displaySlug": "2-my-first-toolbox",
+      "title": "My first toolbox",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "calculation.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "9e5055a50fad74c80cbb56f413cf8024386648352925dac9d624b78744f0eb46"
+    },
+    {
+      "slug": "roll-your-own",
+      "displaySlug": "3-roll-your-own",
+      "title": "Roll your own",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "rectangle.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "a5a2a691bdd7e20ad178bfff46f916ee8b57c681553de7bb71ff31f44e891b37"
+    },
+    {
+      "slug": "arguments-please",
+      "displaySlug": "4-arguments-please",
+      "title": "Arguments, please",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "args.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "f3d8c06151f6cad8ce7f8d9c0e45b919d255c3e7211aca33fc205725596ebae6"
+    },
+    {
+      "slug": "infinite-addition",
+      "displaySlug": "5-infinite-addition",
+      "title": "Infinite addition",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "infinite_add.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "68ee8dde8d5775c159cb8dd20125f4319f4c7964a87ee2e5ee078a289cd56488"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "6-knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "pocket-calculator",
+      "displaySlug": "7-pocket-calculator",
+      "title": "Pocket calculator",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "my_calculator.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "af62c3f59eaa4419eb2b58071c83a6def7e0bf45f12769e36824470413af37c8"
+    },
+    {
+      "slug": "fast-alphabet",
+      "displaySlug": "8-fast-alphabet",
+      "title": "Fast alphabet",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "fast_alphabet.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "b221742ae7578f6306e1c344747da88625c546fb0f87081743638e4c8e87a005"
+    },
+    {
+      "slug": "print-without-print",
+      "displaySlug": "9-print-without-print",
+      "title": "Print without print",
+      "language": "python",
+      "framework": "pytest",
+      "submissionFiles": [
+        "easy_print.py"
+      ],
+      "revisionNumber": 1,
+      "publicBundleHash": "0a196c32e1b7d75029aef505533b52cefc82b57d07c1a37e139b4b97908c9c31"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "slug": "python-inheritance",
+  "name": "Python - Inheritance: a Payroll",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "new-hire",
+      "displaySlug": "new-hire",
+      "title": "New hire",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "4e4bec372f10b812d14a88a16a7858bab5ef127d71babbfa47019490cb47e3e7"
+    },
+    {
+      "slug": "check-the-numbers",
+      "displaySlug": "check-the-numbers",
+      "title": "Check the numbers",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "d49ba49e87fed9b46d51ef9e9b3fc78768fa394dec69f3a9e661d0535d07591a"
+    },
+    {
+      "slug": "on-the-payroll",
+      "displaySlug": "on-the-payroll",
+      "title": "On the payroll",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "238b338ef36888f8e531275d45757bc2bdf56f5a9200d01b5dcc4f8a39be9c42"
+    },
+    {
+      "slug": "payday",
+      "displaySlug": "payday",
+      "title": "Payday",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "c006f88f17c138da37d1d0ae82a2112ef3cb0f38d003ee0b3b1d5ba7ce6fd511"
+    },
+    {
+      "slug": "name-badge",
+      "displaySlug": "name-badge",
+      "title": "Name badge",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "09c5b7fd7cb58ef7c4646b02b3b27d9df01fd52790f332abf395ab870353abcd"
+    },
+    {
+      "slug": "promotion",
+      "displaySlug": "promotion",
+      "title": "Promotion",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b9bf47213f1a50d0ba40f59e95741d990949013cfc3ebd661b596ac2f6c4aec3"
+    },
+    {
+      "slug": "exactly-that",
+      "displaySlug": "exactly-that",
+      "title": "Exactly that",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "29668f32ffc500d809b1609d18314a512156241f12fb89d149d92dbb62a05215"
+    },
+    {
+      "slug": "runs-in-the-family",
+      "displaySlug": "runs-in-the-family",
+      "title": "Runs in the family",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "ad14cea9950791c4bd3f77cb060644f31292408e1793a5d62f8a37a2e807ea96"
+    },
+    {
+      "slug": "children-only",
+      "displaySlug": "children-only",
+      "title": "Children only",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "c20b5fe57f0cd1118c0135a3fe4db536456659a7ff3ebbeb9371a998d8f57846"
+    },
+    {
+      "slug": "office-hours",
+      "displaySlug": "office-hours",
+      "title": "Office hours",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "8f97edfff02e2aa77309b98902d21c9544540983968e9d26f0e40de42ce7351a"
+    },
+    {
+      "slug": "lead-by-example",
+      "displaySlug": "lead-by-example",
+      "title": "Lead by example",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "906214437af59a8e857590ddbf56998d7ec441b5b021475c9848ed2f65ca6921"
+    },
+    {
+      "slug": "build-the-team",
+      "displaySlug": "build-the-team",
+      "title": "Build the team",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "80503f974f0a4201a613f47e5258dd4cbcb20c596ec5ae631cc6fd7ae5b85d4f"
+    },
+    {
+      "slug": "headcount",
+      "displaySlug": "headcount",
+      "title": "Headcount",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "e19ee68abb07ec86e44ce71694894ba85d3876a648f533ea2bfc5d5aa12c76b7"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "duplicate-record",
+      "displaySlug": "duplicate-record",
+      "title": "Duplicate record?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b2ac4ad63a69ad29cfd0554b35de1156e678a9656966372f194ac8b42db7944c"
+    },
+    {
+      "slug": "in-dollars",
+      "displaySlug": "in-dollars",
+      "title": "In dollars",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "1882e61a7b2f167a8c570378510911f6b09a993fdea7c11935444515a98365f7"
+    },
+    {
+      "slug": "tag-it",
+      "displaySlug": "tag-it",
+      "title": "Tag it",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "a9373a610518e3f84e6c43be6ea25f49f74127d99294f5ad7204731dd30acc9c"
+    }
+  ]
+}

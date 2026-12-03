@@ -1,0 +1,177 @@
+{
+  "slug": "python-more-classes-and-objects",
+  "name": "Python - More Classes: a Pizzeria",
+  "structure": "cumulative",
+  "tasks": [
+    {
+      "slug": "fresh-dough",
+      "displaySlug": "fresh-dough",
+      "title": "Fresh dough",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "4a832df0e78e45746b9c561081a47c69a1e21c9f665112ae7204b9dc34dbdcaf"
+    },
+    {
+      "slug": "pile-it-on",
+      "displaySlug": "pile-it-on",
+      "title": "Pile it on",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "1c7bcea881543d9c26e1167d45eb03bff23e9b180f22c847bd85e9cf466f1995"
+    },
+    {
+      "slug": "hold-the-onions",
+      "displaySlug": "hold-the-onions",
+      "title": "Hold the onions",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "cec2e5dfe06d12e41ad548389682a8bfcb731e5af8a79aa558f2102dcc7a8cff"
+    },
+    {
+      "slug": "whats-on-it",
+      "displaySlug": "whats-on-it",
+      "title": "What's on it?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "46726c611cec4491869dd21db3e2999be87582285cb8a3772ab1011eb9a2b911"
+    },
+    {
+      "slug": "price-board",
+      "displaySlug": "price-board",
+      "title": "Price board",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "aba88d6c9b0b6fb0358c596f2a61ba510ef83a125b890616ae09347054d4499a"
+    },
+    {
+      "slug": "keep-count",
+      "displaySlug": "keep-count",
+      "title": "Keep count",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "01646ce45175609e611d0e04f35b8aaf38de25bb9bda286d5e151944089b5f75"
+    },
+    {
+      "slug": "all-at-once",
+      "displaySlug": "all-at-once",
+      "title": "All at once",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "6b5a0c35470406b18b264ad7ccf1729fd52f24d0e16f51a23567b5368fdba358"
+    },
+    {
+      "slug": "say-it-back",
+      "displaySlug": "say-it-back",
+      "title": "Say it back",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "1996e729f571a6e18b2cf9de1fa87c3a3e4dce1b00c7b3fa68460e8093946c74"
+    },
+    {
+      "slug": "the-classic",
+      "displaySlug": "the-classic",
+      "title": "The classic",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "b5362ec65495bfcc92c34e08433df737e1c3aaa97bf561270f7e8355d481ef0d"
+    },
+    {
+      "slug": "from-the-menu",
+      "displaySlug": "from-the-menu",
+      "title": "From the menu",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "2c1bdf304e03a7a377b54a0d8ba443b7e9c5e8cb7109330ad9c964266befc89e"
+    },
+    {
+      "slug": "size-matters",
+      "displaySlug": "size-matters",
+      "title": "Size matters",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "fea87c20932c680590d71b6183cc893076f72cd8f8fdaddfbeafe51204be5d6e"
+    },
+    {
+      "slug": "phone-order",
+      "displaySlug": "phone-order",
+      "title": "Phone order",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "36713ba6543d03bd190c3de45c6a6cce77e27422a8beb12fb7e34a1f221c07f5"
+    },
+    {
+      "slug": "knowledge-check",
+      "displaySlug": "knowledge-check",
+      "title": "Knowledge check",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    },
+    {
+      "slug": "same-pizza",
+      "displaySlug": "same-pizza",
+      "title": "Same pizza?",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "010091edf87eb4ef0aad900bf2659bbba949c8f89d7531cd92f6e09f53f5645d"
+    },
+    {
+      "slug": "extra-cheese",
+      "displaySlug": "extra-cheese",
+      "title": "Extra cheese",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "3f0e66336d2325118501d1c5246184db6698bcf6e7b8928b6bae4b264adc324c"
+    },
+    {
+      "slug": "the-order",
+      "displaySlug": "the-order",
+      "title": "The order",
+      "language": null,
+      "framework": "pytest",
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": "f5dd5a8cce3b3e7cd2dbd461da634a238a4dd04c0a7944ae760a04dbe5db2c53"
+    },
+    {
+      "slug": "class-or-instance",
+      "displaySlug": "class-or-instance",
+      "title": "Class or instance?",
+      "language": null,
+      "framework": null,
+      "submissionFiles": null,
+      "revisionNumber": 1,
+      "publicBundleHash": null
+    }
+  ]
+}
